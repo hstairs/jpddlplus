@@ -1,6 +1,6 @@
 # Supplementary Material
 
-This archive contains the implementation of **ID-DPEX** together with the benchmark domains and problem instances used in the AAAI27 paper.
+This archive contains the implementation of **ID-DPEX** together with the benchmark domains and problem instances used in the AAAI27 paper "Controlling Search Effort with Bounded Exploration in Numeric Planning with Control Variables".
 
 ## Directory Structure
 
